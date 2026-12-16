@@ -29,4 +29,8 @@ graph TD
   SW --- SRV[Ubuntu Server]
   SW --- NAS[NAS]
   SW --- LT[Laptop]
+  SRV --- JFIN[Docker Container, Jellyfin Server]
+  LT --- VM1[Virtual Machine, Ubuntu Server running Splunk]
+  LT --- VM2[Windows 11 Virtual Machine]
+  VM2 --- FWRD[Log Forwarder]
 ```
