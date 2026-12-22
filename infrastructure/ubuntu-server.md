@@ -24,3 +24,8 @@ for Linux systems administration, service hosting, and infrastructure experiment
 | Version | 26.04.1 LTS |
 | Architecture | x86_64 |
 | Remote Administration | Yes, SSH Enabled |
+
+## Automated Maintenance
+
+Routine package updates and system reboots are scheduled weekly during off-hours using cron and a Bash maintenance script.
+Details available in ../runbooks/weekly-maintenance.md

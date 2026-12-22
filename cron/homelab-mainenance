@@ -1,0 +1,5 @@
+
+# Weekly Ubuntu server maintenance
+# Every Wednesday at 01:00 server-local time
+
+0 1 * * 3 root /usr/local/sbin/weekly-maintenance.sh >> /var/log/homelab-maintenance.log 2>&1

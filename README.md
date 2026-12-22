@@ -33,4 +33,14 @@ graph TD
   LT --- VM1[Virtual Machine, Ubuntu Server running Splunk]
   LT --- VM2[Windows 11 Virtual Machine]
   VM2 --- FWRD[Log Forwarder]
+  FWRD --- VM1[Splunk Instance]
 ```
+
+## Administration and Automation
+
+- [Automated Weekly Maintenance] (runbooks/weekly-maintenance.md)
+ - Scheduled package updates and reboots
+ - Bash scripting and cron scheduling
+ - Logging and error handling
+
+
