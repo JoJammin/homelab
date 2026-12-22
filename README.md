@@ -32,8 +32,9 @@ graph TD
   SRV --- JFIN[Docker Container, Jellyfin Server]
   LT --- VM1[Virtual Machine, Ubuntu Server running Splunk]
   LT --- VM2[Windows 11 Virtual Machine]
+  VM1 --- SPLK[Splunk Instance]
   VM2 --- FWRD[Log Forwarder]
-  FWRD --- VM1[Splunk Instance]
+  FWRD --- SPLK[Splunk Instance]
 ```
 
 ## Administration and Automation
