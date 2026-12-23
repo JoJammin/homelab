@@ -41,7 +41,7 @@ graph TD
 
 ## Administration and Automation
 
-- [Automated Weekly Maintenance] (runbooks/weekly-maintenance.md)
+- [Automated Weekly Maintenance](runbooks/weekly-maintenance.md)
  - Scheduled package updates and reboots
  - Bash scripting and cron scheduling
  - Logging and error handling
